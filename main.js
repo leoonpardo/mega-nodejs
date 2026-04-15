@@ -16,8 +16,7 @@ function preguntar(prompt) {
 
 async function explorarJSON() {
   // 1. Pedir credenciales
-  const email = await preguntar("Correo MEGA: ");
-  const password = await preguntar("Contraseña MEGA: ");
+
   const credenciales = await inquirer.prompt([
       {type : 'input', name : 'email', message: 'Correo MEGA:'},
       {type : 'password', name : 'password', message: 'Password MEGA:', mask: '*'}
